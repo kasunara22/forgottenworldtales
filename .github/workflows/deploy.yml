@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: '20'
       - name: Unzip site
-        run: mkdir -p public && unzip -o site.zip -d public
+        run: mkdir -p public && unzip -o site.zip -d public && unzip -o photos-a.zip -d public && unzip -o photos-b.zip -d public
       - name: Install Firebase CLI
         run: npm install -g firebase-tools
       - name: Deploy
